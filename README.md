@@ -14,6 +14,7 @@ information.
 
 ## Updates
 
+- 2026-12-18: This work has been accepted to ICLR 2027. Huge thanks to all reviewers and ACs!
 - 2026-08-24: Released the synthetic experiments from arXiv v1. The complete real-LLM experiments and revised synthetic experiments will be released alongside arXiv v2 in the near future.
 
 ## Installation
